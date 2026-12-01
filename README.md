@@ -1,53 +1,52 @@
-# Hi there, I'm Alikhan 👋
+# Alikhan Hatamov
 
-### Technical Project Manager | Tech-Fluent Delivery Lead
-I combine project management methodology with hands-on web development experience. I bridge the gap between business objectives and technical implementation, facilitating seamless collaboration with engineering teams.
+**Technical Project Management | IT Business Analysis | Product Development**
 
----
+I combine project management and business analysis with hands-on software prototyping, web development and independent game development. My focus is translating business needs into clear requirements, coordinating delivery and improving user experience.
 
-### 🛠️ Technical Stack & Tools
+## Core competencies
 
-**Languages & Web Tech**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+- Project planning, scoping, Agile delivery and backlog prioritization
+- Business process analysis, requirements documentation and stakeholder communication
+- Technical coordination, risk identification and cross-functional collaboration
+- Product thinking, UX/UI and functional prototyping
 
-**Frameworks & Libraries**
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+## Featured projects
 
-**Environment & Tools**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=flat-square&logo=anaconda&logoColor=white)
-![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=flat-square&logo=pycharm&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+| Project | Focus |
+| --- | --- |
+| [Horse 2 Fish – Evolution Simulator](https://github.com/a4lly/Horse-2-Fish-Evo-Sim) | Independent game development, gameplay systems, progression design and iterative product development |
+| [Project Management Dashboard](https://github.com/a4lly/Project-Management-Dashboard-Sample) | Web-based project management dashboard prototype and interface design |
+| [FOUR Interactive](https://github.com/a4lly/FOUR-Interactive) | Interactive web experiment and creative interface prototyping |
 
----
+## Technical background
 
-### 🤖 AI Tooling & Workflow
+**Languages and web technologies**
 
-| Domain | Tools | Focus |
-| :--- | :--- | :--- |
-| **Engineering & AI** | Claude | Core logic, AI engineering, system prompts |
-| **Front-End Dev** | Antigravity | Rapid UI buildout & component workflow |
-| **Design & UI/UX** | Framer · Figma AI · Claude | Hybrid interface design & interactive prototypes |
-| **Media Creation** | Google AI Studio · Gemini | Video workflows & generative image editing |
-| **Learning & Research** | Gemini (NotebookLM) | Structured study, synthesis & documentation |
+![HTML5](https://img.shields.io/badge/HTML5-374151?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-374151?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-374151?style=flat-square&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-374151?style=flat-square&logo=python&logoColor=white)
 
----
+**Frameworks and development tools**
 
-### 📌 What I Bring to Technical Projects
-- **Technical Communication:** Fluent in web frameworks and development workflows to estimate technical effort accurately and mitigate risks.
-- **Agile Execution:** Planning, scoping, sprint organization, and backlog prioritization with a deep understanding of code dependencies.
-- **Hands-on Prototyping:** Ability to read codebase structures, build functional UI prototypes, and assist with initial technical scoping.
+![React](https://img.shields.io/badge/React-374151?style=flat-square&logo=react&logoColor=white)
+![Django](https://img.shields.io/badge/Django-374151?style=flat-square&logo=django&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-374151?style=flat-square&logo=bootstrap&logoColor=white)
+![Git](https://img.shields.io/badge/Git-374151?style=flat-square&logo=git&logoColor=white)
 
----
+Additional tools and environments: Anaconda, PyCharm and Defold (game development).
 
-### 📫 Let's Connect
-- **LinkedIn:** [linkedin.com/in/alikhan-hatamov](#)
+**Design and AI-assisted workflows**
 
+Framer, Figma, Claude, Antigravity, Gemini, Google AI Studio and NotebookLM — used for prototyping, development assistance, research, documentation and media creation.
 
-- 🔭 I’m currently working on some kind of business process tasks
-- 🌱 I’m currently learning Project Management and IT Business Analysis integration
-- 👯 I’m looking for help with and to collaborate on Business Analysis
+## Current focus
+
+Exploring the integration of technical project management and IT business analysis, business process improvement and independent game development.
+
+Open to collaboration on business analysis and technical product initiatives.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/alikhan-hatamov/) · [GitHub](https://github.com/a4lly)
